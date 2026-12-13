@@ -1,0 +1,6 @@
+{
+  "name": "Cut Zone Unisex Salon",
+  "description": "Precision grooming, bespoke haircuts, beard sculpting, and online appointment booking at Cut Zone Unisex Salon, Greater Noida.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
